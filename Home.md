@@ -65,13 +65,14 @@ systemctl enable iptables.service
 `sudo systemctl restart iptables`
 
 ### Install Golang
+```
+sudo dnf install golang
+mkdir -p $HOME/go
+echo 'export GOPATH=$HOME/go' >> $HOME/.bashrc
+source $HOME/.bashrc
 
-`$ sudo dnf install golang`
-`$ mkdir -p $HOME/go`
-`$ echo 'export GOPATH=$HOME/go' >> $HOME/.bashrc`
-`$ source $HOME/.bashrc`
-
+```
 Check that GOPATH is set correctly with this command:
 
-`$ go env GOPATH`
-`/home/user/go`
+go env GOPATH
+/home/user/go
