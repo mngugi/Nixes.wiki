@@ -74,5 +74,5 @@ source $HOME/.bashrc
 ```
 Check that GOPATH is set correctly with this command:
 
-go env GOPATH
-/home/user/go
+`go env GOPATH`
+`/home/user/go`
