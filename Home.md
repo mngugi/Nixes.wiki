@@ -253,3 +253,6 @@ sudo firewall-cmd --permanent --add-rich-rule 'rule family="ipv4" \
 service name="mysql" source address="10.1.1.0/24" accept'
 
 ```
+
+---
+
