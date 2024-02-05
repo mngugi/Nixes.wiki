@@ -330,3 +330,12 @@ sudo dnf install v4l-utils
 v4l2-ctl --list-devices
 sudo dnf install guvcview
 ```
+
+---
+
+### Install Weka on Fedora
+`sudo ln -s /var/lib/snapd/snap /snap`
+`sudo snap install weka`
+
+---
+
