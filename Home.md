@@ -334,8 +334,12 @@ sudo dnf install guvcview
 ---
 
 ### Install Weka on Fedora
-`sudo ln -s /var/lib/snapd/snap /snap`
-`sudo snap install weka`
 
+```Bash
+sudo ln -s /var/lib/snapd/snap /snap
+
+sudo snap install weka
+
+```
 ---
 
