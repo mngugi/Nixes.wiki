@@ -356,3 +356,18 @@ On Fedora 25 or later, Fedora Media Writer is available in the default repositor
    ` mediawriter`
 
 ---
+
+### How to fix WirePlumber high CPU usage
+
+1.Enable [monosoul/wireplumber-high-cpu-usage-fix](https://copr.fedorainfracloud.org/coprs/monosoul/wireplumber-high-cpu-usage-fix/) COPR
+
+`sudo dnf copr enable monosoul/wireplumber-high-cpu-usage-fix`
+
+2. Update repo metadata and install the new WirePlumber package
+```
+sudo dnf update --refresh
+
+```
+3. Restart WirePlumber
+
+`systemctl --user restart wireplumber`
