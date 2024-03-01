@@ -375,3 +375,34 @@ sudo dnf update --refresh
 systemctl --user restart wireplumber
 
 ```
+
+---
+
+## Cuda Installation and Configuration
+
+### Install local repository on file system:
+
+`sudo rpm --install cuda-repo-<distro>-X-Y-local-<version>*.x86_64.rpm`
+
+### Install the new CUDA public GPG key:
+`sudo dnf config-manager --add-repo https://developer.download.nvidia.com/compute/cuda/repos/$distro/x86_64/cuda-$distro.repo`
+
+### Clean DNF repository cache:
+
+`sudo dnf clean expire-cache`
+
+### Install CUDA SDK:
+
+`sudo dnf module install nvidia-driver:latest-dkms`
+`sudo dnf install cuda-toolkit`
+
+`sudo dnf --disablerepo="rpmfusion-nonfree*" install cuda`
+`sudo grub2-mkconfig -o /boot/grub2/grub.cfg`
+
+### Reboot the system:
+
+`sudo reboot`
+
+### Check Version
+`nvcc --version`
+
