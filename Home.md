@@ -418,4 +418,4 @@ systemctl --user restart wireplumber
    3  sudo ./VMware-Player-Full-17.5.1-23298084.x86_64.bundle
 
 ```
-
+---
