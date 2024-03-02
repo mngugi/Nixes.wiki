@@ -406,3 +406,16 @@ systemctl --user restart wireplumber
 ### Check Version
 `nvcc --version`
 
+---
+## Set up VMware player on Fedora
+
+```yumi
+
+   0 sudo dnf install kernel-devel
+    
+   1  sudo VMware-Player-Full-17.5.1-23298084.x86_64.bundle
+   2  chmod +x VMware-Player-Full-17.5.1-23298084.x86_64.bundle
+   3  sudo ./VMware-Player-Full-17.5.1-23298084.x86_64.bundle
+
+```
+
