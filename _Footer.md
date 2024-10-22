@@ -1,0 +1,1 @@
+### Nixes is a page dedicated to Linux and Unix OSes configuration. 
