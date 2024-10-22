@@ -496,8 +496,8 @@ Run the following command:
 Verify that the XAMPP server is running by opening a web browser and navigating to `http://localhost.`
 Once the XAMPP server is started, you can access it by navigating to `http://localhost` in your web browser. You can also access specific XAMPP components by navigating to the following URLs:
 
-**Apache**:` http://localhost/xampp/`
-**PHPMyAdmin:** `http://localhost/phpmyadmin/`
-**MariaDB: **`http://localhost:3306/`
-**FTP Server:** `ftp://localhost/`
+* **Apache**:` http://localhost/xampp/`
+* **PHPMyAdmin:** `http://localhost/phpmyadmin/`
+* **MariaDB:**`http://localhost:3306/`
+* **FTP Server:** `ftp://localhost/`
 
