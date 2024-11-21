@@ -59,6 +59,12 @@ Answer Y when asked for confirmation.
 
 `$ sudo usermod -aG vboxusers $USER`
 
+Perform a reboot. 
+`Check vboxusers group.`
+---
+
+
+---
 
 ### To Install IPTables on Fedora
 
